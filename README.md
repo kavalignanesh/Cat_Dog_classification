@@ -18,7 +18,7 @@ This project is a CNN-based image classification system built using TensorFlow.
 
 ## 📊 Model Details
 - Dataset: CIFAR-10 (filtered for cats and dogs)
-- Input size: 32x32 images
+- CIFAR-10 source images are 32x32 and are resized to 96x96 for MobileNetV2
 - Binary classification (Cat vs Dog)
 
 ## ▶️ How to Run
@@ -28,7 +28,7 @@ This project is a CNN-based image classification system built using TensorFlow.
 
 ## ⚠️ Note
 This model is trained only on cat and dog classes.  
-For unknown images, prediction may not be accurate.
+The notebook labels middle-range model scores as “Unknown.” This is a simple confidence threshold, not a guarantee that other animal or object types will always be rejected.
 
 ## 📌 Future Improvements
 - Multi-class classification
