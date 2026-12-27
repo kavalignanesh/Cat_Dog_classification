@@ -21,10 +21,14 @@ This project is a CNN-based image classification system built using TensorFlow.
 - CIFAR-10 source images are 32x32 and are resized to 96x96 for MobileNetV2
 - Binary classification (Cat vs Dog)
 
-## ▶️ How to Run
-1. Open the notebook in Google Colab
-2. Run all cells
-3. Upload an image for prediction
+## How to run in Google Colab
+
+1. Open `Cat_Dog_classification.ipynb` in Google Colab.
+2. Optionally select a GPU under **Runtime → Change runtime type** for faster training.
+3. Run the cells in order. The notebook installs dependencies, downloads CIFAR-10 and trains the model.
+4. When prompted, upload an image to run a prediction.
+
+The notebook uses `google.colab.files` for uploads, so its upload cell requires Colab.
 
 ## ⚠️ Note
 This model is trained only on cat and dog classes.  
